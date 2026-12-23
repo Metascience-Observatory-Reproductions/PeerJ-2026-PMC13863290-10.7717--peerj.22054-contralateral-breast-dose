@@ -1,0 +1,29 @@
+== control_R-Breast_Dmean_FB.csv
+1 files -> <repo>/screen/out/control_R-Breast_Dmean_FB with 1 workers (deep)
+  HIT tier 1: <repo>/screen/parts/control_R-Breast_Dmean_FB.csv
+[   52.0s] 1/1 tier 1=1
+== cols01-03.csv
+1 files -> <repo>/screen/out/cols01-03 with 1 workers (deep)
+[  600.0s] 1/1 error=1
+== cols04-06.csv
+== cols07-09.csv
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '<repo>/screen/out/cols07-09/cols07-09.csv.1a48cd5a.json.tmp'
+1 files -> <repo>/screen/out/cols07-09 with 1 workers (deep)
+== cols10-12.csv
+0 files -> <repo>/screen/out/cols10-12 with 1 workers (deep)
+== cols13-15.csv
+0 files -> <repo>/screen/out/cols13-15 with 1 workers (deep)
+== cols16-18.csv
+0 files -> <repo>/screen/out/cols16-18 with 1 workers (deep)
+== cols19-21.csv
+0 files -> <repo>/screen/out/cols19-21 with 1 workers (deep)
+== cols22-24.csv
+0 files -> <repo>/screen/out/cols22-24 with 1 workers (deep)
+== cols25-27.csv
+0 files -> <repo>/screen/out/cols25-27 with 1 workers (deep)
+== cols28-30.csv
+0 files -> <repo>/screen/out/cols28-30 with 1 workers (deep)
+== cols31-32.csv
+0 files -> <repo>/screen/out/cols31-32 with 1 workers (deep)

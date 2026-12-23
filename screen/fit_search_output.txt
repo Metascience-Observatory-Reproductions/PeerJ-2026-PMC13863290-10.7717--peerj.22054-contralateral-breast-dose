@@ -1,0 +1,20 @@
+1. Minimax fit of a + b z to the published values (largest error t; t <= 0.005 means
+   every printed value is reproduced):
+   patients 1-30                      a = 1.27326, b = 0.32793, t = 0.00887
+   patients 1-15                      a = 1.27516, b = 0.32928, t = 0.00484
+   patients 16-30                     a = 1.27024, b = 0.32408, t = 0.00801
+   patients 1-30 without 16, 17, 21   a = 1.27516, b = 0.32928, t = 0.00484
+
+2. Grid search, a in 1.2600-1.2900 and b in 0.3180-0.3380, step 0.0001:
+   27 of 30, patients not reproduced [4, 7, 16]: 27 grid points, e.g. (1.275, 0.3258)
+   27 of 30, patients not reproduced [16, 17, 21]: 6 grid points, e.g. (1.2751, 0.3293)
+   No grid point reproduces more than 27 cells.
+
+3. Constants with 3 decimals that reproduce patients 1-15: none
+   Constants with 4 decimals that reproduce the 27 cells (all except patients 16, 17, 21):
+   [(1.2751, 0.3293), (1.2752, 0.3292), (1.2752, 0.3293), (1.2753, 0.3291), (1.2753, 0.3292), (1.2753, 0.3293)]
+
+4. The screen's replay constants 1.275 + 0.329 z: 26 of 30 cells; not reproduced: patients [7, 16, 17, 21].
+   Patient 7 (cell AD10) is stored as 1.8 with number format "0.00", so the sheet shows 1.80;
+   1.275 + 0.329 z gives 1.7946, which prints as 1.79. The screen read the cell as
+   "1.8" with one decimal and counted it as reproduced.
